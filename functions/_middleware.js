@@ -23,9 +23,10 @@ export async function onRequest(context) {
 
   // Only the canonical Telegram-gated admin route is permitted.
   // Any other URL containing an admin-like path segment is a hard 404.
-  const adminLike = lowerPath.split("/").some(segment =>
-    segment.includes("admin") || segment === "dashboard"
-  );
+  // Check the route's first segment only. Static asset filenames such as
+  // /assets/Admin-<hash>.js must never be mistaken for admin routes.
+  const firstSegment = lowerPath.split("/").filter(Boolean)[0] || "";
+  const adminLike = firstSegment.includes("admin") || firstSegment === "dashboard";
   const canonicalAdminPath = lowerPath === ADMIN_ROOT || lowerPath.startsWith(ADMIN_ROOT + "/");
 
   if (adminLike && !canonicalAdminPath) return notFound();
