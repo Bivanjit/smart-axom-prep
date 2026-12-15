@@ -1,4 +1,4 @@
-import {ArrowUpRight,CalendarDays,Download,FileText,Globe,GraduationCap,Info} from "lucide-react";
+import {ArrowUpRight,CalendarDays,Download,Globe,GraduationCap,Info} from "lucide-react";
 
 const astu="https://astu.ac.in/";
 const noticePage="https://astu.ac.in/?page_id=41890";
