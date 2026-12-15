@@ -3,6 +3,7 @@ import {dirname,join} from "node:path";
 
 const origin="https://smartprepaxom.bronaxis.in";
 const routes=[
+ ["\/cee-2027-notice","Assam CEE 2027 Official Notice, Dates & Application | SmartPrep Axom","Official ASTU CEE 2027 notice: application dates, exam schedule, fee, paper pattern and verified university links."],
  ["/about","About SmartPrep Axom","Learn about SmartPrep Axom, an independent Assam CEE preparation project and its study resources."],
  ["/about-developer","About the Developer | SmartPrep Axom","Read the story behind SmartPrep Axom: an independent Assam CEE preparation project built by an aspirant to make useful study resources easier to access and affordable."],
  ["/creator-credit","Creator Credit | Ronin — SmartPrep Axom","Creator credit for Ronin, with an overview of SmartPrep Axom’s Assam CEE study resources, practice tools, exam insights and admission-planning features."],
